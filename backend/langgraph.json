@@ -1,0 +1,23 @@
+{
+  "name": "clinical_orientation_graph",
+  "description": "LangGraph workflow pour l'orientation clinique préliminaire.",
+  "entry": "supervisor",
+  "nodes": [
+    {"id": "supervisor", "type": "state", "description": "Orchestre l'étape suivante."},
+    {"id": "diagnostic_agent", "type": "state", "description": "Pose les questions du patient et produit une synthèse clinique."},
+    {"id": "ask_patient", "type": "tool", "description": "Tool de questions patient gérée via MCP."},
+    {"id": "physician_review", "type": "human", "description": "Étape Human-in-the-Loop pour la revue médecin."},
+    {"id": "report_agent", "type": "state", "description": "Génère le rapport final structuré."}
+  ],
+  "edges": [
+    {"from": "supervisor", "to": "diagnostic_agent", "condition": "diagnostic_agent"},
+    {"from": "supervisor", "to": "ask_patient", "condition": "ask_patient"},
+    {"from": "supervisor", "to": "physician_review", "condition": "physician_review"},
+    {"from": "supervisor", "to": "report_agent", "condition": "report_agent"},
+    {"from": "supervisor", "to": "END", "condition": "FINISH"},
+    {"from": "diagnostic_agent", "to": "supervisor"},
+    {"from": "ask_patient", "to": "supervisor"},
+    {"from": "physician_review", "to": "supervisor"},
+    {"from": "report_agent", "to": "END"}
+  ]
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "respiratory_red_flags",
+    "category": "red_flags",
+    "text": "Signes de gravité respiratoire : essoufflement aigu, douleur thoracique, hémoptysie, cyanose ou troubles de conscience."
+  },
+  {
+    "id": "general_recommendation",
+    "category": "interim_care",
+    "text": "Recommandation prudente : repos, hydratation, alimentation légère, surveillance de la température et retour rapide vers un professionnel en cas d'aggravation."
+  },
+  {
+    "id": "fever_monitoring",
+    "category": "monitoring",
+    "text": "Pour une fièvre modérée, encourager la prise de liquides, la surveillance des signes de déshydratation et la consultation en cas de fièvre persistante au-delà de 48 heures."
+  },
+  {
+    "id": "benign_clinical_pattern",
+    "category": "benign",
+    "text": "Un cas bénin inclut des symptômes légers sans fièvre élevée, sans détresse respiratoire et sans douleur thoracique. La surveillance à domicile suffit souvent."
+  },
+  {
+    "id": "environmental_history",
+    "category": "history",
+    "text": "Les antécédents environnementaux et allergies doivent être pris en compte : exposition à des irritants, tabagisme, asthme, infections virales récentes."
+  }
+]
